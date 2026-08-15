@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SilverRush Style - Exclusive Jewelry Sale</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cinzel', 'Playfair Display', Georgia, serif;
+        }
+
+        body, html {
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            height: 100vh;
+            width: 100vw;
+            /* Luxury Jewelry Background Theme */
+            background: linear-gradient(rgba(18, 11, 20, 0.75), rgba(18, 11, 20, 0.9)), 
+                        url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .luxury-card {
+            background: rgba(35, 23, 38, 0.45);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid rgba(230, 194, 129, 0.3);
+            border-radius: 28px;
+            padding: 45px 35px;
+            max-width: 480px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7), 0 0 40px rgba(230, 194, 129, 0.1);
+            animation: luxuryFloat 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .sale-tag {
+            display: inline-block;
+            padding: 6px 18px;
+            background: linear-gradient(135deg, rgba(230, 194, 129, 0.2), rgba(197, 139, 103, 0.3));
+            border: 1px solid #e6c281;
+            color: #f7e7c4;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 50px;
+            margin-bottom: 20px;
+        }
+
+        .brand-title {
+            color: #ffffff;
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .discount-title {
+            color: #e6c281;
+            font-size: 2.8rem;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 12px;
+            text-shadow: 0 2px 15px rgba(230, 194, 129, 0.3);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .luxury-card p {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 32px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .shop-btn {
+            position: relative;
+            display: inline-block;
+            width: 100%;
+            padding: 18px 36px;
+            color: #120b14;
+            font-size: 1.05rem;
+            font-weight: 800;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            border-radius: 50px;
+            background: linear-gradient(135deg, #f7e7c4 0%, #e6c281 50%, #c58b67 100%);
+            box-shadow: 0 8px 25px rgba(230, 194, 129, 0.35);
+            transition: all 0.4s ease;
+            overflow: hidden;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .shop-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+            transition: all 0.6s ease;
+        }
+
+        .shop-btn:hover::before {
+            left: 100%;
+        }
+
+        .shop-btn:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 12px 30px rgba(230, 194, 129, 0.5);
+        }
+
+        .shop-btn:active {
+            transform: translateY(-1px);
+        }
+
+        @keyframes luxuryFloat {
+            0% {
+                opacity: 0;
+                transform: translateY(40px) scale(0.92);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .luxury-card {
+                padding: 35px 22px;
+            }
+            .brand-title {
+                font-size: 1.5rem;
+            }
+            .discount-title {
+                font-size: 2.2rem;
+            }
+            .shop-btn {
+                padding: 15px 28px;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero-container">
+        <div class="luxury-card">
+            <span class="sale-tag">25th Anniversary Sale</span>
+            <div class="brand-title">SilverRush Style</div>
+            <div class="discount-title">HUGE SALE! 95% OFF</div>
+            <p>Explore exquisite designer gemstone jewelry, sterling silver pendants, rings, and necklaces at unbeatable prices.</p>
+            
+            <a href="https://www.jdoqocy.com/click-101843645-11260306" class="shop-btn" target="_blank" rel="noopener">Shop Collection Now &rarr;</a>
+        </div>
+    </div>
+
+</body>
+</html>
